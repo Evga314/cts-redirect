@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="status_active">LSPosed: active (changes apply immediately)</string>
+    <string name="status_inactive">LSPosed: NOT active (enable for System Framework and reboot)</string>
+    <string name="toggle_enabled">Intercept gesture bar hold</string>
+    <string name="label_action">Action:</string>
+    <string name="mode_assist">Default assistant (ACTION_ASSIST)</string>
+    <string name="mode_broadcast">Broadcast (Intent)</string>
+    <string name="mode_app">App / Activity</string>
+    <string name="mode_shell">Shell command</string>
+    <string name="hint_bc_action">Action (e.g. com.example.ACTION)</string>
+    <string name="hint_bc_pkg">Package (optional)</string>
+    <string name="hint_app_target">package or package/activity</string>
+    <string name="btn_pick_app">Pick app</string>
+    <string name="dialog_pick_app">Select app</string>
+    <string name="hint_shell_cmd">Command (e.g. settings ...)</string>
+    <string name="cb_shell_root">Run as root (su)</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_help">Help</string>
+    <string name="toast_saved">Saved</string>
+    <string name="help_title">How it works</string>
+    <string name="btn_close">Close</string>
+    <string name="help_text">Requirements:\n• Android 15+ with AOSP ContextualSearchManagerService.\n• Keep system Circle to Search enabled in navigation settings.\n• Enable this module in LSPosed for System Framework (android) and reboot once.\n\nModes:\n1. Default assistant — sends ACTION_ASSIST.\n2. Broadcast — sends an Intent directly from system_server (e.g. TextGrab: Action com.arslan.textgrab.action.CAPTURE, Package com.arslan.textgrab).\n3. App / Activity — launches an app by package name or explicit package/activity.\n4. Shell command — runs via sh, or via su if root is checked (15s timeout).\n\nPermissions:\nModes 1–3 work without root. Settings apply immediately after pressing Save without rebooting.\n\nTroubleshooting:\nCheck LSPosed logs for tag CTSRedirect.</string>
+</resources>

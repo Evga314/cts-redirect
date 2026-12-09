@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="status_active">LSPosed: активен (настройки применяются сразу)</string>
+    <string name="status_inactive">LSPosed: НЕ активен (включите для System Framework и перезагрузите)</string>
+    <string name="toggle_enabled">Перехват удержания полоски</string>
+    <string name="label_action">Действие:</string>
+    <string name="mode_assist">Помощник по умолчанию (ACTION_ASSIST)</string>
+    <string name="mode_broadcast">Broadcast (Intent)</string>
+    <string name="mode_app">Приложение / Activity</string>
+    <string name="mode_shell">Shell-команда</string>
+    <string name="hint_bc_action">Action (напр. com.example.ACTION)</string>
+    <string name="hint_bc_pkg">Package (необязательно)</string>
+    <string name="hint_app_target">пакет или пакет/активити</string>
+    <string name="btn_pick_app">Выбрать приложение</string>
+    <string name="dialog_pick_app">Выбор приложения</string>
+    <string name="hint_shell_cmd">Команда (напр. settings ...)</string>
+    <string name="cb_shell_root">Запускать от root (su)</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_help">Справка</string>
+    <string name="toast_saved">Сохранено</string>
+    <string name="help_title">Справка</string>
+    <string name="btn_close">Закрыть</string>
+    <string name="help_text">Условия работы:\n• Android 15+ со стандартным ContextualSearchManagerService.\n• В системных настройках навигации должен быть включён Circle to Search.\n• Активируйте модуль в LSPosed для System Framework (android) и один раз перезагрузите устройство.\n\nРежимы:\n1. Помощник по умолчанию — отправляет системный ACTION_ASSIST.\n2. Broadcast — шлёт Intent напрямую из system_server (пример для TextGrab: Action com.arslan.textgrab.action.CAPTURE, Package com.arslan.textgrab).\n3. Приложение / Activity — открывает приложение по имени пакета или пакет/активити.\n4. Shell-команда — выполняется через sh или через su при включённой галочке root (таймаут 15 с).\n\nПрава:\nРежимы 1–3 работают без root. После нажатия «Сохранить» настройки применяются сразу без перезагрузки.\n\nДиагностика:\nСтатус хука пишется в лог LSPosed под тегом CTSRedirect.</string>
+</resources>
