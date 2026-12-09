@@ -4,6 +4,8 @@
 
 Minimalist LSPosed module that intercepts the native Android gesture bar hold (Circle to Search) directly inside `system_server` and redirects it to a custom action — without overlay touch zones, background daemons, or network permissions.
 
+**Note.** This module was originally built with AI assistance for personal use and published in case someone else finds it useful. Core functionality has been tested on-device, though edge cases on other ROMs may exist.
+
 ## Requirements
 
 * **Android 15+** with the standard AOSP `ContextualSearchManagerService`
