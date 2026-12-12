@@ -18,7 +18,7 @@ Minimalist LSPosed module that intercepts the native Android gesture bar hold (C
 
 * **Toggle interception** on/off anytime without rebooting (returns to native Circle to Search when disabled).
 * **4 action modes:**
-  1. **Default assistant** — launches system `ACTION_ASSIST`.
+  1. **Default assistant** — launches the system default digital assistant.
   2. **Broadcast (Intent)** — sends an explicit or implicit broadcast directly from `system_server` (no root required).
   3. **App / Activity** — launches any installed package or `package/activity` component.
   4. **Shell command** — executes a command via `sh`, or via `su` when the optional root checkbox is enabled (15s timeout).
